@@ -97,3 +97,14 @@ Code is borrowed from the microchip website. To use the serial port simply perfo
 ```C
 printf("Its windy today");
 ```
+
+## Code Examples
+```C
+/* Stepper starts rotating depending on flags.step_dir */
+start_stepper();
+stop_stepper();
+
+spin_clockwise();
+change_stepper_dir();
+stop_stepper();
+```
